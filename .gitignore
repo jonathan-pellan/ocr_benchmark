@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.vscode/
+
+# Virtual environments
+.venv
+
+# Data and outputs content
+/data/gt/*
+/outputs/ocr/lightonocr/*
+/outputs/ocr/docling/*
+/outputs/ocr/marker/*
+/outputs/ocr/mistral_ocr/*
+/data/raw/*
+/docs

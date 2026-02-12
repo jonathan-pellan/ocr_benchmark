@@ -1,0 +1,17 @@
+outil,document,mode,n_pages,doc_duration_s,total_page_duration_s,mean_page_s,median_page_s,std_page_s
+docling,2506.09886v1.pdf,document,10,426.577,426.577,42.658,42.658,0.0
+docling,annex-58-task-1-technologies-task-report_extract.pdf,document,9,3.73,3.73,0.414,0.414,0.0
+docling,Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf,document,42,10.962,10.962,0.261,0.261,0.0
+docling,Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf,document,9,3.712,3.712,0.412,0.412,0.0
+lightonocr,2506.09886v1.pdf,page_batch,10,41.476,145.525,14.553,15.096,3.921
+lightonocr,annex-58-task-1-technologies-task-report_extract.pdf,page_batch,9,18.349,62.553,6.95,6.836,1.193
+lightonocr,Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf,page_batch,42,53.031,183.727,4.374,3.166,3.985
+lightonocr,Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf,page_batch,10,10.014,35.484,3.548,3.477,1.326
+marker,2506.09886v1.pdf,page_batch,10,201.766,200.512,20.051,16.861,10.494
+marker,annex-58-task-1-technologies-task-report_extract.pdf,page_batch,9,103.157,101.651,11.295,10.536,3.997
+marker,Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf,page_batch,42,200.584,192.413,4.581,4.12,3.623
+marker,Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf,page_batch,10,27.23,25.586,2.559,1.816,2.09
+mistral_ocr,2506.09886v1.pdf,document,10,5.986,5.986,0.599,0.599,0.0
+mistral_ocr,annex-58-task-1-technologies-task-report_extract.pdf,document,9,3.314,3.314,0.368,0.368,0.0
+mistral_ocr,Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf,document,42,8.22,8.22,0.196,0.196,0.0
+mistral_ocr,Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf,document,10,2.085,2.085,0.208,0.208,0.0

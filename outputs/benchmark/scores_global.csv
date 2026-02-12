@@ -1,0 +1,5 @@
+outil,mean_cer,mean_char_f1,mean_char_precision,mean_char_recall,mean_formula_ned,mean_formula_similarity,mean_teds,mean_wer,mean_word_f1,mean_word_precision,mean_word_recall
+docling,0.4016,0.7401,0.8099,0.7401,0.4709,0.5291,0.515,0.4252,0.6968,0.7584,0.7016
+lightonocr,0.3753,0.8801,0.8757,0.9379,0.3497,0.6503,0.8917,0.4691,0.8514,0.8418,0.8994
+marker,0.2488,0.8505,0.8816,0.8528,0.7005,0.2995,0.5233,0.2442,0.8255,0.8512,0.8268
+mistral_ocr,0.234,0.937,0.9169,0.9856,0.3899,0.6101,0.4852,0.3027,0.9156,0.9014,0.9634

@@ -1,0 +1,5 @@
+outil,mode,n_documents,n_pages,total_duration_s,mean_page_s,median_page_s
+docling,document,4,70,444.981,6.357,0.261
+lightonocr,page_batch,4,71,122.87,6.018,4.059
+marker,page_batch,4,71,532.737,7.326,5.24
+mistral_ocr,document,4,71,19.605,0.276,0.196

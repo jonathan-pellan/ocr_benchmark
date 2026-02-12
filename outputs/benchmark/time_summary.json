@@ -1,0 +1,1370 @@
+[
+  {
+    "tool_name": "docling",
+    "processing_mode": "document",
+    "n_documents": 4,
+    "total_pages": 70,
+    "total_duration_s": 444.981,
+    "mean_page_duration_s": 6.357,
+    "median_page_duration_s": 0.261,
+    "documents": [
+      {
+        "doc_name": "2506.09886v1.pdf",
+        "processing_mode": "document",
+        "n_pages": 10,
+        "doc_duration_s": 426.577,
+        "total_page_duration_s": 426.577,
+        "mean_page_duration_s": 42.658,
+        "median_page_duration_s": 42.658,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 1,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 2,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 3,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 4,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 5,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 6,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 7,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 8,
+            "duration_s": 42.658
+          },
+          {
+            "page_index": 9,
+            "duration_s": 42.658
+          }
+        ]
+      },
+      {
+        "doc_name": "annex-58-task-1-technologies-task-report_extract.pdf",
+        "processing_mode": "document",
+        "n_pages": 9,
+        "doc_duration_s": 3.73,
+        "total_page_duration_s": 3.73,
+        "mean_page_duration_s": 0.414,
+        "median_page_duration_s": 0.414,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.414
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.414
+          }
+        ]
+      },
+      {
+        "doc_name": "Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf",
+        "processing_mode": "document",
+        "n_pages": 42,
+        "doc_duration_s": 10.962,
+        "total_page_duration_s": 10.962,
+        "mean_page_duration_s": 0.261,
+        "median_page_duration_s": 0.261,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 9,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 10,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 11,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 12,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 13,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 14,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 15,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 16,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 17,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 18,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 19,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 20,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 21,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 22,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 23,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 24,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 25,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 26,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 27,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 28,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 29,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 30,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 31,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 32,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 33,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 34,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 35,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 36,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 37,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 38,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 39,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 40,
+            "duration_s": 0.261
+          },
+          {
+            "page_index": 41,
+            "duration_s": 0.261
+          }
+        ]
+      },
+      {
+        "doc_name": "Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf",
+        "processing_mode": "document",
+        "n_pages": 9,
+        "doc_duration_s": 3.712,
+        "total_page_duration_s": 3.712,
+        "mean_page_duration_s": 0.412,
+        "median_page_duration_s": 0.412,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.412
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.412
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tool_name": "lightonocr",
+    "processing_mode": "page_batch",
+    "n_documents": 4,
+    "total_pages": 71,
+    "total_duration_s": 122.87,
+    "mean_page_duration_s": 6.018,
+    "median_page_duration_s": 4.059,
+    "documents": [
+      {
+        "doc_name": "2506.09886v1.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 10,
+        "doc_duration_s": 41.476,
+        "total_page_duration_s": 145.525,
+        "mean_page_duration_s": 14.553,
+        "median_page_duration_s": 15.096,
+        "std_page_duration_s": 3.921,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 15.11
+          },
+          {
+            "page_index": 1,
+            "duration_s": 15.083
+          },
+          {
+            "page_index": 2,
+            "duration_s": 18.444
+          },
+          {
+            "page_index": 3,
+            "duration_s": 16.399
+          },
+          {
+            "page_index": 4,
+            "duration_s": 12.3
+          },
+          {
+            "page_index": 5,
+            "duration_s": 21.31
+          },
+          {
+            "page_index": 6,
+            "duration_s": 8.145
+          },
+          {
+            "page_index": 7,
+            "duration_s": 10.753
+          },
+          {
+            "page_index": 8,
+            "duration_s": 16.477
+          },
+          {
+            "page_index": 9,
+            "duration_s": 11.504
+          }
+        ]
+      },
+      {
+        "doc_name": "annex-58-task-1-technologies-task-report_extract.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 9,
+        "doc_duration_s": 18.349,
+        "total_page_duration_s": 62.553,
+        "mean_page_duration_s": 6.95,
+        "median_page_duration_s": 6.836,
+        "std_page_duration_s": 1.193,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 6.242
+          },
+          {
+            "page_index": 1,
+            "duration_s": 6.979
+          },
+          {
+            "page_index": 2,
+            "duration_s": 9.272
+          },
+          {
+            "page_index": 3,
+            "duration_s": 8.064
+          },
+          {
+            "page_index": 4,
+            "duration_s": 5.269
+          },
+          {
+            "page_index": 5,
+            "duration_s": 6.126
+          },
+          {
+            "page_index": 6,
+            "duration_s": 7.482
+          },
+          {
+            "page_index": 7,
+            "duration_s": 6.283
+          },
+          {
+            "page_index": 8,
+            "duration_s": 6.836
+          }
+        ]
+      },
+      {
+        "doc_name": "Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 42,
+        "doc_duration_s": 53.031,
+        "total_page_duration_s": 183.727,
+        "mean_page_duration_s": 4.374,
+        "median_page_duration_s": 3.166,
+        "std_page_duration_s": 3.985,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 7.803
+          },
+          {
+            "page_index": 1,
+            "duration_s": 7.217
+          },
+          {
+            "page_index": 2,
+            "duration_s": 6.897
+          },
+          {
+            "page_index": 3,
+            "duration_s": 8.408
+          },
+          {
+            "page_index": 4,
+            "duration_s": 3.007
+          },
+          {
+            "page_index": 5,
+            "duration_s": 2.556
+          },
+          {
+            "page_index": 6,
+            "duration_s": 1.836
+          },
+          {
+            "page_index": 7,
+            "duration_s": 3.753
+          },
+          {
+            "page_index": 8,
+            "duration_s": 2.008
+          },
+          {
+            "page_index": 9,
+            "duration_s": 3.32
+          },
+          {
+            "page_index": 10,
+            "duration_s": 1.069
+          },
+          {
+            "page_index": 11,
+            "duration_s": 2.81
+          },
+          {
+            "page_index": 12,
+            "duration_s": 7.215
+          },
+          {
+            "page_index": 13,
+            "duration_s": 7.973
+          },
+          {
+            "page_index": 14,
+            "duration_s": 1.712
+          },
+          {
+            "page_index": 15,
+            "duration_s": 3.084
+          },
+          {
+            "page_index": 16,
+            "duration_s": 2.858
+          },
+          {
+            "page_index": 17,
+            "duration_s": 3.497
+          },
+          {
+            "page_index": 18,
+            "duration_s": 2.774
+          },
+          {
+            "page_index": 19,
+            "duration_s": 3.053
+          },
+          {
+            "page_index": 20,
+            "duration_s": 3.952
+          },
+          {
+            "page_index": 21,
+            "duration_s": 4.718
+          },
+          {
+            "page_index": 22,
+            "duration_s": 21.307
+          },
+          {
+            "page_index": 23,
+            "duration_s": 1.454
+          },
+          {
+            "page_index": 24,
+            "duration_s": 8.786
+          },
+          {
+            "page_index": 25,
+            "duration_s": 2.75
+          },
+          {
+            "page_index": 26,
+            "duration_s": 4.029
+          },
+          {
+            "page_index": 27,
+            "duration_s": 3.773
+          },
+          {
+            "page_index": 28,
+            "duration_s": 7.847
+          },
+          {
+            "page_index": 29,
+            "duration_s": 0.822
+          },
+          {
+            "page_index": 30,
+            "duration_s": 1.192
+          },
+          {
+            "page_index": 31,
+            "duration_s": 3.849
+          },
+          {
+            "page_index": 32,
+            "duration_s": 4.11
+          },
+          {
+            "page_index": 33,
+            "duration_s": 1.608
+          },
+          {
+            "page_index": 34,
+            "duration_s": 6.231
+          },
+          {
+            "page_index": 35,
+            "duration_s": 15.408
+          },
+          {
+            "page_index": 36,
+            "duration_s": 1.472
+          },
+          {
+            "page_index": 37,
+            "duration_s": 1.173
+          },
+          {
+            "page_index": 38,
+            "duration_s": 3.248
+          },
+          {
+            "page_index": 39,
+            "duration_s": 1.096
+          },
+          {
+            "page_index": 40,
+            "duration_s": 1.151
+          },
+          {
+            "page_index": 41,
+            "duration_s": 0.901
+          }
+        ]
+      },
+      {
+        "doc_name": "Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 10,
+        "doc_duration_s": 10.014,
+        "total_page_duration_s": 35.484,
+        "mean_page_duration_s": 3.548,
+        "median_page_duration_s": 3.477,
+        "std_page_duration_s": 1.326,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 3.407
+          },
+          {
+            "page_index": 1,
+            "duration_s": 3.028
+          },
+          {
+            "page_index": 2,
+            "duration_s": 5.658
+          },
+          {
+            "page_index": 3,
+            "duration_s": 4.059
+          },
+          {
+            "page_index": 4,
+            "duration_s": 2.41
+          },
+          {
+            "page_index": 5,
+            "duration_s": 4.56
+          },
+          {
+            "page_index": 6,
+            "duration_s": 4.621
+          },
+          {
+            "page_index": 7,
+            "duration_s": 3.348
+          },
+          {
+            "page_index": 8,
+            "duration_s": 3.547
+          },
+          {
+            "page_index": 9,
+            "duration_s": 0.846
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tool_name": "marker",
+    "processing_mode": "page_batch",
+    "n_documents": 4,
+    "total_pages": 71,
+    "total_duration_s": 532.737,
+    "mean_page_duration_s": 7.326,
+    "median_page_duration_s": 5.24,
+    "documents": [
+      {
+        "doc_name": "2506.09886v1.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 10,
+        "doc_duration_s": 201.766,
+        "total_page_duration_s": 200.512,
+        "mean_page_duration_s": 20.051,
+        "median_page_duration_s": 16.861,
+        "std_page_duration_s": 10.494,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 33.141
+          },
+          {
+            "page_index": 1,
+            "duration_s": 31.576
+          },
+          {
+            "page_index": 2,
+            "duration_s": 21.643
+          },
+          {
+            "page_index": 3,
+            "duration_s": 17.069
+          },
+          {
+            "page_index": 4,
+            "duration_s": 36.884
+          },
+          {
+            "page_index": 5,
+            "duration_s": 13.347
+          },
+          {
+            "page_index": 6,
+            "duration_s": 6.892
+          },
+          {
+            "page_index": 7,
+            "duration_s": 14.937
+          },
+          {
+            "page_index": 8,
+            "duration_s": 16.653
+          },
+          {
+            "page_index": 9,
+            "duration_s": 8.37
+          }
+        ]
+      },
+      {
+        "doc_name": "annex-58-task-1-technologies-task-report_extract.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 9,
+        "doc_duration_s": 103.157,
+        "total_page_duration_s": 101.651,
+        "mean_page_duration_s": 11.295,
+        "median_page_duration_s": 10.536,
+        "std_page_duration_s": 3.997,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 11.837
+          },
+          {
+            "page_index": 1,
+            "duration_s": 8.583
+          },
+          {
+            "page_index": 2,
+            "duration_s": 12.166
+          },
+          {
+            "page_index": 3,
+            "duration_s": 17.754
+          },
+          {
+            "page_index": 4,
+            "duration_s": 8.805
+          },
+          {
+            "page_index": 5,
+            "duration_s": 8.744
+          },
+          {
+            "page_index": 6,
+            "duration_s": 10.536
+          },
+          {
+            "page_index": 7,
+            "duration_s": 5.947
+          },
+          {
+            "page_index": 8,
+            "duration_s": 17.279
+          }
+        ]
+      },
+      {
+        "doc_name": "Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 42,
+        "doc_duration_s": 200.584,
+        "total_page_duration_s": 192.413,
+        "mean_page_duration_s": 4.581,
+        "median_page_duration_s": 4.12,
+        "std_page_duration_s": 3.623,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 3.967
+          },
+          {
+            "page_index": 1,
+            "duration_s": 1.009
+          },
+          {
+            "page_index": 2,
+            "duration_s": 1.009
+          },
+          {
+            "page_index": 3,
+            "duration_s": 3.837
+          },
+          {
+            "page_index": 4,
+            "duration_s": 3.411
+          },
+          {
+            "page_index": 5,
+            "duration_s": 4.687
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.805
+          },
+          {
+            "page_index": 7,
+            "duration_s": 12.586
+          },
+          {
+            "page_index": 8,
+            "duration_s": 1.683
+          },
+          {
+            "page_index": 9,
+            "duration_s": 2.986
+          },
+          {
+            "page_index": 10,
+            "duration_s": 0.997
+          },
+          {
+            "page_index": 11,
+            "duration_s": 4.272
+          },
+          {
+            "page_index": 12,
+            "duration_s": 16.99
+          },
+          {
+            "page_index": 13,
+            "duration_s": 6.118
+          },
+          {
+            "page_index": 14,
+            "duration_s": 2.572
+          },
+          {
+            "page_index": 15,
+            "duration_s": 5.317
+          },
+          {
+            "page_index": 16,
+            "duration_s": 4.688
+          },
+          {
+            "page_index": 17,
+            "duration_s": 5.807
+          },
+          {
+            "page_index": 18,
+            "duration_s": 5.24
+          },
+          {
+            "page_index": 19,
+            "duration_s": 5.174
+          },
+          {
+            "page_index": 20,
+            "duration_s": 5.708
+          },
+          {
+            "page_index": 21,
+            "duration_s": 8.233
+          },
+          {
+            "page_index": 22,
+            "duration_s": 8.941
+          },
+          {
+            "page_index": 23,
+            "duration_s": 2.13
+          },
+          {
+            "page_index": 24,
+            "duration_s": 6.992
+          },
+          {
+            "page_index": 25,
+            "duration_s": 5.112
+          },
+          {
+            "page_index": 26,
+            "duration_s": 5.994
+          },
+          {
+            "page_index": 27,
+            "duration_s": 5.335
+          },
+          {
+            "page_index": 28,
+            "duration_s": 8.059
+          },
+          {
+            "page_index": 29,
+            "duration_s": 1.008
+          },
+          {
+            "page_index": 30,
+            "duration_s": 1.273
+          },
+          {
+            "page_index": 31,
+            "duration_s": 2.557
+          },
+          {
+            "page_index": 32,
+            "duration_s": 5.455
+          },
+          {
+            "page_index": 33,
+            "duration_s": 2.516
+          },
+          {
+            "page_index": 34,
+            "duration_s": 12.564
+          },
+          {
+            "page_index": 35,
+            "duration_s": 9.352
+          },
+          {
+            "page_index": 36,
+            "duration_s": 1.378
+          },
+          {
+            "page_index": 37,
+            "duration_s": 1.243
+          },
+          {
+            "page_index": 38,
+            "duration_s": 2.565
+          },
+          {
+            "page_index": 39,
+            "duration_s": 1.273
+          },
+          {
+            "page_index": 40,
+            "duration_s": 0.967
+          },
+          {
+            "page_index": 41,
+            "duration_s": 0.603
+          }
+        ]
+      },
+      {
+        "doc_name": "Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf",
+        "processing_mode": "page_batch",
+        "n_pages": 10,
+        "doc_duration_s": 27.23,
+        "total_page_duration_s": 25.586,
+        "mean_page_duration_s": 2.559,
+        "median_page_duration_s": 1.816,
+        "std_page_duration_s": 2.09,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.677
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.483
+          },
+          {
+            "page_index": 2,
+            "duration_s": 6.782
+          },
+          {
+            "page_index": 3,
+            "duration_s": 2.192
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.979
+          },
+          {
+            "page_index": 5,
+            "duration_s": 5.163
+          },
+          {
+            "page_index": 6,
+            "duration_s": 3.861
+          },
+          {
+            "page_index": 7,
+            "duration_s": 2.578
+          },
+          {
+            "page_index": 8,
+            "duration_s": 1.431
+          },
+          {
+            "page_index": 9,
+            "duration_s": 1.44
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tool_name": "mistral_ocr",
+    "processing_mode": "document",
+    "n_documents": 4,
+    "total_pages": 71,
+    "total_duration_s": 19.605,
+    "mean_page_duration_s": 0.276,
+    "median_page_duration_s": 0.196,
+    "documents": [
+      {
+        "doc_name": "2506.09886v1.pdf",
+        "processing_mode": "document",
+        "n_pages": 10,
+        "doc_duration_s": 5.986,
+        "total_page_duration_s": 5.986,
+        "mean_page_duration_s": 0.599,
+        "median_page_duration_s": 0.599,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.599
+          },
+          {
+            "page_index": 9,
+            "duration_s": 0.599
+          }
+        ]
+      },
+      {
+        "doc_name": "annex-58-task-1-technologies-task-report_extract.pdf",
+        "processing_mode": "document",
+        "n_pages": 9,
+        "doc_duration_s": 3.314,
+        "total_page_duration_s": 3.314,
+        "mean_page_duration_s": 0.368,
+        "median_page_duration_s": 0.368,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.368
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.368
+          }
+        ]
+      },
+      {
+        "doc_name": "Cours jour 2 Fluides et Réglementations Licence RTIF 2024.pdf",
+        "processing_mode": "document",
+        "n_pages": 42,
+        "doc_duration_s": 8.22,
+        "total_page_duration_s": 8.22,
+        "mean_page_duration_s": 0.196,
+        "median_page_duration_s": 0.196,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 9,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 10,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 11,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 12,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 13,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 14,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 15,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 16,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 17,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 18,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 19,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 20,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 21,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 22,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 23,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 24,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 25,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 26,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 27,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 28,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 29,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 30,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 31,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 32,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 33,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 34,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 35,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 36,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 37,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 38,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 39,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 40,
+            "duration_s": 0.196
+          },
+          {
+            "page_index": 41,
+            "duration_s": 0.196
+          }
+        ]
+      },
+      {
+        "doc_name": "Heaten-A.S.-Heatbooster-Brochure-May-2023.pdf",
+        "processing_mode": "document",
+        "n_pages": 10,
+        "doc_duration_s": 2.085,
+        "total_page_duration_s": 2.085,
+        "mean_page_duration_s": 0.208,
+        "median_page_duration_s": 0.208,
+        "std_page_duration_s": 0.0,
+        "pages": [
+          {
+            "page_index": 0,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 1,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 2,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 3,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 4,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 5,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 6,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 7,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 8,
+            "duration_s": 0.208
+          },
+          {
+            "page_index": 9,
+            "duration_s": 0.208
+          }
+        ]
+      }
+    ]
+  }
+]
